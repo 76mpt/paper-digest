@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-01](digests/2026/2026-12-01.md)：WAM vs VLA 受控比較：把延遲算進去後 WAM 優勢消失、兩者在 chunk 交界都跳 19 mm；GroundedDream 對齊多段 rollout 動態後做世界模型內 RL；SeGo-WAM 證明 action 只需語意和幾何；LongWM-Bench 評 12 個互動世界模型的 60–180 秒 rollout 🚩。
 - [2026-11-28](digests/2026/2026-11-28.md)：目標日 Fri, 27 Nov 2026 arXiv 沒有公布（感恩節假期），今天沒有新論文。
 - [2026-11-27](digests/2026/2026-11-27.md)：NWM 稽核發現訓練和 rollout 的動作編碼不一致，只修輸入誤差就降 42%；WorldReforge 顯示 5 個機器人世界模型幾乎贏不了「複製第一幀」；CoDiCount 用 codec 運動向量幫 VLM 數重複次數 🚩；CoWM 單一人體示範轉機器人 🚩。
 - [2026-11-26](digests/2026/2026-11-26.md)：Agent-State LAM 先學代理人物理狀態再推 latent action（P2 的同動機對手，有 code）；Any2Act 用單一示範（含人體影片）指定沒看過的任務並追蹤示範進度 🚩；SimPWM 凍結模擬物體測影片世界模型是否真的跟著條件走。
