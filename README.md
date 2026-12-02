@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-02](digests/2026/2026-12-02.md)：DiffRAC 用凍結 video diffusion 的時間 attention 數重複動作 🚩；Persistence Floors 量 4 個 latent 世界模型「複製上一幀」的分數並提出 lift；The Latent Clock 指出 latent 時間壓縮讓快速事件失敗；Measuring the Planner 把 55% 的 planning 失敗歸給 CEM。
 - [2026-12-01](digests/2026/2026-12-01.md)：WAM vs VLA 受控比較：把延遲算進去後 WAM 優勢消失、兩者在 chunk 交界都跳 19 mm；GroundedDream 對齊多段 rollout 動態後做世界模型內 RL；SeGo-WAM 證明 action 只需語意和幾何；LongWM-Bench 評 12 個互動世界模型的 60–180 秒 rollout 🚩。
 - [2026-11-28](digests/2026/2026-11-28.md)：目標日 Fri, 27 Nov 2026 arXiv 沒有公布（感恩節假期），今天沒有新論文。
 - [2026-11-27](digests/2026/2026-11-27.md)：NWM 稽核發現訓練和 rollout 的動作編碼不一致，只修輸入誤差就降 42%；WorldReforge 顯示 5 個機器人世界模型幾乎贏不了「複製第一幀」；CoDiCount 用 codec 運動向量幫 VLM 數重複次數 🚩；CoWM 單一人體示範轉機器人 🚩。
