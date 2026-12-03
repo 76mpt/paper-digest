@@ -6,6 +6,10 @@
 
 <!-- TRENDS-INDEX -->
 
+## 2026-12-03（[日報](../digests/2026/2026-12-03.md)）
+- **最值得讀**：[WAMs Are Strong Semi-Supervised Imitation Learners](https://arxiv.org/abs/2612.02020)（大量只有影片的示範加少量動作示範就追平全標籤 WAM，並用因果測試拆成「未來預測要很多影片、動作 readout 只要少量動作」；無標籤影片預訓練的機制證據，動作先驗的價值要落在未來預測端）；[CueBridge-WAM](https://arxiv.org/abs/2612.01901)（人體示範影片指定任務，沒看過的任務 56.0%，勝過語言條件 OpenWAM-Alpha 的 42.3%，🚩）。
+- **趨勢**：延續 11-25 Entangle／11-26 Any2Act／11-27 CoWM 的示範指定任務，CueBridge-WAM 是一週內第四篇，且直接贏過語言條件；空位剩「計數器判斷做完沒」和週期任務。延續 11-14／12-01 延遲主題，轉向 WAM 自身的推論與訓練成本（CliffStop 每 chunk 3–4 次去噪就夠、DyWAM 延遲降 4.9 倍、DreamPulse 降 64%），JAM 顯示世界模型的好處來自預訓練而非測試時生成未來，支持「世界模型只在訓練時用、部署只跑動作流」。延續 11-25 SWEEP-Bench 的示範速度問題：SpeedWAM 把速度當條件；新出現的 KATok 把動作 token 拆成內容與節奏，直接對應「同一動作不論快慢同一個碼」，可當週期先驗的碼本設計。延續 11-27 LeWM 成為標準 baseline 與 11-21／11-24 planner 失敗歸因：ContextWorld（loss 低但沒用到歷史）、goal-image 攻擊、elite plans 的預先登記 matched controls、ShiftWM-Bench。延續 11-24／12-01「3D 勝過 2D」：GSWAM（CoRL 2026）。event 首次以訓練時中間動力學監督進入 WAM（DreamPulse），部署不需 event 相機。今天沒有 RAC 論文。
+
 ## 2026-12-02（[日報](../digests/2026/2026-12-02.md)）
 - **最值得讀**：[DiffRAC](https://arxiv.org/abs/2611.41907)（凍結的 Wan video diffusion 去噪器的時間 attention 當 RAC 的運動先驗，週期後驗 × 活動門控取代外觀 self-similarity；碩論的直接競爭，也反過來證明影片生成模型內部有可讀的週期結構，OBO 數字很高要確認協定，🚩）；[Persistence Floors](https://arxiv.org/abs/2611.39709)（4 個 latent 世界模型的「複製上一幀」分數，38 格中 28 格光靠複製就過 0.5，提出對 read-out 不變的 lift；先導論文評估表的格式）。
 - **趨勢**：延續 11-13 Prediction or Persistence／11-27 WorldReforge 的 persistence 對照，今天變成可直接採用的指標（lift）。延續 11-21／11-24／11-25 planner 失敗歸因：Measuring the Planner 把 55% 的失敗算給 CEM 的動作時間解析度不匹配。延續 11-20／11-25／11-27「世界模型有沒有用對動作」：Mistaken Identity 指出 WAM 手臂動作對、物體結果卻是別的動作的。延續 11-13／11-19 不確定性不可靠：ensemble 分歧在 rollout 上退化成亂猜、追的是「動得多不多」而不是動力學。新出現：The Latent Clock 指出 latent 影片模型的時間壓縮讓「組內位移大」的事件失敗，和 11-18／11-19 的 VAE 週期假象同一類，是碩論頻率牆在生成模型裡的版本，橋接實驗要加這個對照。延續 11-24／11-26 結構錨定的 latent action：FreeAct（NeurIPS 2026）把離散 latent action 對齊到末端 SE(3) 運動，先驗 (1) 的手臂版已被頂會接受。延續 10-23 的「無語言」空位：SimVLA 2.0 證明語言預訓練對固定任務清單沒有幫助，空位剩下「沒看過的任務怎麼指定」。慢特徵出現兩個相反結論（E2EWAM：慢特徵捷徑侵蝕動態；Slow-Feature Goal Scoring：慢特徵空間利於 planning），對週期動態要分開看。
