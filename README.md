@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-04](digests/2026/2026-12-04.md)：開源 27B WAM Praxis-1 顯示誤差主要來自想像的未來而非動作 readout；WACA 指出外觀分不出的未來成功率差 21 點；episode 長度就能預測失敗（AUROC 0.997）；EventWorld 只用 event 預測未來幾何。
 - [2026-12-03](digests/2026/2026-12-03.md)：WAM 用大量無動作影片加少量動作示範即追平全標籤；CueBridge-WAM 以人體示範影片指定任務、勝過語言條件 🚩；KATok 把動作 token 拆成內容與節奏；DreamPulse 用 event 監督 WAM 的幀間動力學、延遲降 64%。
 - [2026-12-02](digests/2026/2026-12-02.md)：DiffRAC 用凍結 video diffusion 的時間 attention 數重複動作 🚩；Persistence Floors 量 4 個 latent 世界模型「複製上一幀」的分數並提出 lift；The Latent Clock 指出 latent 時間壓縮讓快速事件失敗；Measuring the Planner 把 55% 的 planning 失敗歸給 CEM。
 - [2026-12-01](digests/2026/2026-12-01.md)：WAM vs VLA 受控比較：把延遲算進去後 WAM 優勢消失、兩者在 chunk 交界都跳 19 mm；GroundedDream 對齊多段 rollout 動態後做世界模型內 RL；SeGo-WAM 證明 action 只需語意和幾何；LongWM-Bench 評 12 個互動世界模型的 60–180 秒 rollout 🚩。
