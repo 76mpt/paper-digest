@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-12](digests/2026/2026-12-12.md)：MIRAI 不用動作標籤預訓練 latent WAM、在多個想像未來上邊際化動作；LTA 把 latent action 做成正交矩陣、組合性從結構長出來（漂移機制的結構性解法）；Arrow of Time 指出影片／世界模型能靠 codec 壓縮痕跡作弊；PhAIL 實機顯示 WAM 勝過 VLA，但 zero-shot 大語言模型最強；OPTIC 顯示 in-context 模仿只跟位置不跟物體 🚩。
 - [2026-12-11](digests/2026/2026-12-11.md)：LeCun 掛名的 EgoExoWM 用解析 ego 模型加學出來的互動殘差，參數約少三分之二、控制頻率改變也撐得住 👤；Lend Me Your Hands 只用 egocentric 人體影片預訓練 WAM，拿到機器人預訓練約 90% 的效益；Claws 每步離散化讓 Atari rollout 幾千步零錯誤 🚩；GeoAuto 受控比較顯示幾何要當輸出監督、不當輸入。
 - [2026-12-10](digests/2026/2026-12-10.md)：VR4WAM 訓練 100 多個 WAM 顯示表徵 latent 優於重建 latent、第二空間要當目標不當輸入；RoboKata 指出 in-context WAM 沒在讀示範、改用嚴格成功率 🚩；MoBridge 用 TCP 與手指關節監督跨 embodiment latent action 🚩；WorldTruth／ActRefiner 量出世界模型評估 policy 時過度樂觀；VET 純影像任務介面 🚩。
 - [2026-12-09](digests/2026/2026-12-09.md)：DemoShift-Bench 顯示示範影片條件的 policy 無法「重複任務、調整速度」🚩；WE-Dream 的 latent-action 預訓練比 hand-pose 監督高 20–40 點；影片世界模型追不上 SO(3) 旋轉、轉回原處就失準 🚩；單一 IMU 計數已不是瓶頸、set 邊界才是 🚩；Physics-IQ 的 CI 比排行榜差距還大。
