@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-15](digests/2026/2026-12-15.md)：CollaParte 顯示 action chunk 洩漏讓 policy 跟著示範節奏而非夥伴走（π0.5 停頓下 46%→10%）；V-JEPA 2 的方向表徵是閉合環、線性 probe 解得出卻控制不了；DECODE 指出長 rollout 漂移與自然運動綁在一起；LAXE、GLA 兩篇大規模 latent action 預訓練。
 - [2026-12-12](digests/2026/2026-12-12.md)：MIRAI 不用動作標籤預訓練 latent WAM、在多個想像未來上邊際化動作；LTA 把 latent action 做成正交矩陣、組合性從結構長出來（漂移機制的結構性解法）；Arrow of Time 指出影片／世界模型能靠 codec 壓縮痕跡作弊；PhAIL 實機顯示 WAM 勝過 VLA，但 zero-shot 大語言模型最強；OPTIC 顯示 in-context 模仿只跟位置不跟物體 🚩。
 - [2026-12-11](digests/2026/2026-12-11.md)：LeCun 掛名的 EgoExoWM 用解析 ego 模型加學出來的互動殘差，參數約少三分之二、控制頻率改變也撐得住 👤；Lend Me Your Hands 只用 egocentric 人體影片預訓練 WAM，拿到機器人預訓練約 90% 的效益；Claws 每步離散化讓 Atari rollout 幾千步零錯誤 🚩；GeoAuto 受控比較顯示幾何要當輸出監督、不當輸入。
 - [2026-12-10](digests/2026/2026-12-10.md)：VR4WAM 訓練 100 多個 WAM 顯示表徵 latent 優於重建 latent、第二空間要當目標不當輸入；RoboKata 指出 in-context WAM 沒在讀示範、改用嚴格成功率 🚩；MoBridge 用 TCP 與手指關節監督跨 embodiment latent action 🚩；WorldTruth／ActRefiner 量出世界模型評估 policy 時過度樂觀；VET 純影像任務介面 🚩。
@@ -30,6 +31,3 @@
 - [2026-11-19](digests/2026/2026-11-19.md)：RWM（ANYmal D）learned simulator 稽核：one-step 準確度誤判設計選擇、ensemble 不確定性 1σ 只覆蓋 4.6%；6 個互動影片世界模型 rollout 時相機高度被拉回人眼高度。
 - [2026-11-18](digests/2026/2026-11-18.md)：Flip Test 顯示 11 個影片世界模型在「差幾毫米未來就翻轉」的反事實對上低於亂猜；RRM 綜述 + RRM-Bench-1K 發現 reward model 的 dense credit 追時間而非任務狀態。
 - [2026-11-17](digests/2026/2026-11-17.md)：LASR 檢查 latent action 是否真的編碼動作而非狀態/進度捷徑（含正負對照）；WATO 讓 joint WAM 部署比 CEM 快 11.5 倍。
-- [2026-11-14](digests/2026/2026-11-14.md)：同一批（Fri 13 Nov）的第二梯隊：CGEM 用 critic 記「改變成功機率的事件」解 decision aliasing（週期任務的進度問題）；Bind-WAM 只在不確定時才讓 WAM 想像未來。
-- [2026-11-13](digests/2026/2026-11-13.md)：V-JEPA 2 的 predictor 幾乎不比「複製現在」好（persistence 對照）；RSSM 想像 rollout 隨步數丟失任務訊號而 ensemble 察覺不到。
-- [2026-11-12](digests/2026/2026-11-12.md)：OnlyAct 從 V-JEPA 2 抽 latent action；記憶型 VLA 在計數任務上把時間當進度（phantom progress）。
