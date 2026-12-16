@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-16](digests/2026/2026-12-16.md)：Knowing When to Stop 指出 VLA 常「做到了又弄壞」，完成判斷要包含維持住；JEPAGeneralist（NeurIPS 2026）只蒸餾影片世界模型的時間差當 motion reward；WAMU 顯示 WAM 的 OOD 差距在 action stream 怎麼用影片表徵；I-WAM 用一段人體影片指定任務 🚩；凍結 JEPA 世界模型的 planner 一天五篇。
 - [2026-12-15](digests/2026/2026-12-15.md)：CollaParte 顯示 action chunk 洩漏讓 policy 跟著示範節奏而非夥伴走（π0.5 停頓下 46%→10%）；V-JEPA 2 的方向表徵是閉合環、線性 probe 解得出卻控制不了；DECODE 指出長 rollout 漂移與自然運動綁在一起；LAXE、GLA 兩篇大規模 latent action 預訓練。
 - [2026-12-12](digests/2026/2026-12-12.md)：MIRAI 不用動作標籤預訓練 latent WAM、在多個想像未來上邊際化動作；LTA 把 latent action 做成正交矩陣、組合性從結構長出來（漂移機制的結構性解法）；Arrow of Time 指出影片／世界模型能靠 codec 壓縮痕跡作弊；PhAIL 實機顯示 WAM 勝過 VLA，但 zero-shot 大語言模型最強；OPTIC 顯示 in-context 模仿只跟位置不跟物體 🚩。
 - [2026-12-11](digests/2026/2026-12-11.md)：LeCun 掛名的 EgoExoWM 用解析 ego 模型加學出來的互動殘差，參數約少三分之二、控制頻率改變也撐得住 👤；Lend Me Your Hands 只用 egocentric 人體影片預訓練 WAM，拿到機器人預訓練約 90% 的效益；Claws 每步離散化讓 Atari rollout 幾千步零錯誤 🚩；GeoAuto 受控比較顯示幾何要當輸出監督、不當輸入。
