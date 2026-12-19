@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-19](digests/2026/2026-12-19.md)：WAMology 用 300 萬次閉迴路試驗拆解 WAM，拿掉影片 loss 在 LIBERO 沒差、在 RoboLab 從 38% 掉到 3%；ETCounts 🚩 把 self-similarity 注入 Video-LLM 做多動作長影片計數；WorldAtlas 🚩 顯示 19 個模型中 18 個的動作準確率從 30 秒到 60 秒下降；SwiftWAM 以不看語言的 IDM 在單張 4090 上 15–30 Hz 執行。
 - [2026-12-18](digests/2026/2026-12-18.md)：Correlation Is Not Agreement 顯示世界模型評估器排序可完全正確、逐筆判定卻錯 46%（而且是悲觀方向，和 12-10 WorldTruth 相反）；LIBERO-Belt 要求重複次數不寫進指令、延遲計入模擬時間，沒有模型推廣到沒見過的重複深度；PhaseJEPA（AAAI 2027）把 JEPA predictor 換成閉式相位旋轉；Why JEPA Can Fail 證明 LeWM 型 loss 的最佳解可能對控制無用。
 - [2026-12-17](digests/2026/2026-12-17.md)：Dream Exploitation 顯示夢中訓練的 controller 夢中分數和真實回報無排序相關、Under Pressure（AAAI 2027）量出 learned progress reward 權重越大越會「高 reward 低成功」，計數器 reward 要先證明不會被 RL 鑽；Action as anchor 的 loop matching 與 AP-JEPA 的時間尺度分離給先驗 (2) 理論骨架；PHASE 一段 RGB 示範指定新任務 🚩。
 - [2026-12-16](digests/2026/2026-12-16.md)：Knowing When to Stop 指出 VLA 常「做到了又弄壞」，完成判斷要包含維持住；JEPAGeneralist（NeurIPS 2026）只蒸餾影片世界模型的時間差當 motion reward；WAMU 顯示 WAM 的 OOD 差距在 action stream 怎麼用影片表徵；I-WAM 用一段人體影片指定任務 🚩；凍結 JEPA 世界模型的 planner 一天五篇。
