@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-22](digests/2026/2026-12-22.md)：VLM 判官分不出「差一點」和「完成」（ICLR 2027，near-miss 讓重排序優勢少 30–61%），計數器 reward 要照同一協定測；無動作影片的未來監督能靜默讓 WAM 在特定視覺條件下從 95.5% 掉到 0.2%；Drift-WAM 一步出動作 45.5 ms、Solis 用 rolling diffusion 提高回饋頻率；Post-training 與 Action-coordinates 讓 JEPA 世界模型直接為規劃而訓練。
 - [2026-12-19](digests/2026/2026-12-19.md)：WAMology 用 300 萬次閉迴路試驗拆解 WAM，拿掉影片 loss 在 LIBERO 沒差、在 RoboLab 從 38% 掉到 3%；ETCounts 🚩 把 self-similarity 注入 Video-LLM 做多動作長影片計數；WorldAtlas 🚩 顯示 19 個模型中 18 個的動作準確率從 30 秒到 60 秒下降；SwiftWAM 以不看語言的 IDM 在單張 4090 上 15–30 Hz 執行。
 - [2026-12-18](digests/2026/2026-12-18.md)：Correlation Is Not Agreement 顯示世界模型評估器排序可完全正確、逐筆判定卻錯 46%（而且是悲觀方向，和 12-10 WorldTruth 相反）；LIBERO-Belt 要求重複次數不寫進指令、延遲計入模擬時間，沒有模型推廣到沒見過的重複深度；PhaseJEPA（AAAI 2027）把 JEPA predictor 換成閉式相位旋轉；Why JEPA Can Fail 證明 LeWM 型 loss 的最佳解可能對控制無用。
 - [2026-12-17](digests/2026/2026-12-17.md)：Dream Exploitation 顯示夢中訓練的 controller 夢中分數和真實回報無排序相關、Under Pressure（AAAI 2027）量出 learned progress reward 權重越大越會「高 reward 低成功」，計數器 reward 要先證明不會被 RL 鑽；Action as anchor 的 loop matching 與 AP-JEPA 的時間尺度分離給先驗 (2) 理論骨架；PHASE 一段 RGB 示範指定新任務 🚩。
@@ -30,8 +31,3 @@
 - [2026-11-26](digests/2026/2026-11-26.md)：Agent-State LAM 先學代理人物理狀態再推 latent action（P2 的同動機對手，有 code）；Any2Act 用單一示範（含人體影片）指定沒看過的任務並追蹤示範進度 🚩；SimPWM 凍結模擬物體測影片世界模型是否真的跟著條件走。
 - [2026-11-25](digests/2026/2026-11-25.md)：DexLatentWorld 在點雲上從人手示範學跨 embodiment 的 3D latent action 🚩；Entangle 用一段人體影片當 context 指定任務的 WAM 🚩；DriveOddsBench 預先登記檢驗 11 個駕駛世界模型，全部低估不確定性。
 - [2026-11-24](digests/2026/2026-11-24.md)：EgoLAM 用實測手腕運動監督 latent action、相機運動另給 forward model 🚩；FlowScope 受控比較顯示公制 3D scene flow 預訓練勝過 2D tracks 與 scale-free 3D；Round-Trip Check 發現 CEM 越優化越會丟掉已解出的問題。
-- [2026-11-21](digests/2026/2026-11-21.md)：O²LaF 用同一個預訓練 video DiT 同時當 inverse／forward dynamics 先驗學 latent action；Forced Response 用週期激振測影片世界模型的共振與非線性響應 🚩；JEPA planner 96% 失敗是「物體不動、模型預測有進展」。
-- [2026-11-20](digests/2026/2026-11-20.md)：DiWALI 從人與機器人 play 影片學 latent action 世界模型並在想像中 RL（合體版的直接競爭）；StrideWorld 用模型自己前幾步的 stride 當固定參考檢查長程動作一致性。
-- [2026-11-19](digests/2026/2026-11-19.md)：RWM（ANYmal D）learned simulator 稽核：one-step 準確度誤判設計選擇、ensemble 不確定性 1σ 只覆蓋 4.6%；6 個互動影片世界模型 rollout 時相機高度被拉回人眼高度。
-- [2026-11-18](digests/2026/2026-11-18.md)：Flip Test 顯示 11 個影片世界模型在「差幾毫米未來就翻轉」的反事實對上低於亂猜；RRM 綜述 + RRM-Bench-1K 發現 reward model 的 dense credit 追時間而非任務狀態。
-- [2026-11-17](digests/2026/2026-11-17.md)：LASR 檢查 latent action 是否真的編碼動作而非狀態/進度捷徑（含正負對照）；WATO 讓 joint WAM 部署比 CEM 快 11.5 倍。
