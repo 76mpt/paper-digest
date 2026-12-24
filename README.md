@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-24](digests/2026/2026-12-24.md)：Same Rankings 證明 visual reward 的離線排序分數高不代表 RL 有用（依分數挑 reward 不比隨機好），計數器 reward 必須拿 RL 結果證明；Tora-live 🚩（ICLR 2027）定義 contact-phase drift，接觸時機比感知品質退化得快；RAP 發現世界模型多搜幾輪、預測成本越低，執行反而越差；ReCASE、PIVOT 用一段參考示範校準品質與進度。
 - [2026-12-23](digests/2026/2026-12-23.md)：RoboVIF 🚩 把「換一段示範，policy 會不會跟著換」做成 benchmark（22 個任務家族、每個場景配多段示範）；Closer is not always better 發現 SSv2 上常數和 V-JEPA 2 的 latent 誤差幾乎一樣（0.77 vs 0.76），挑對未來卻是 9.9% 對 87.1%；SSB-WM 🚩 只靠世界模型和不用 LLM 的 parser 模仿第三人稱影片；EvUBody（ICLR 2027）是 event 輔助上半身加手部重建的資料集。
 - [2026-12-22](digests/2026/2026-12-22.md)：VLM 判官分不出「差一點」和「完成」（ICLR 2027，near-miss 讓重排序優勢少 30–61%），計數器 reward 要照同一協定測；無動作影片的未來監督能靜默讓 WAM 在特定視覺條件下從 95.5% 掉到 0.2%；Drift-WAM 一步出動作 45.5 ms、Solis 用 rolling diffusion 提高回饋頻率；Post-training 與 Action-coordinates 讓 JEPA 世界模型直接為規劃而訓練。
 - [2026-12-19](digests/2026/2026-12-19.md)：WAMology 用 300 萬次閉迴路試驗拆解 WAM，拿掉影片 loss 在 LIBERO 沒差、在 RoboLab 從 38% 掉到 3%；ETCounts 🚩 把 self-similarity 注入 Video-LLM 做多動作長影片計數；WorldAtlas 🚩 顯示 19 個模型中 18 個的動作準確率從 30 秒到 60 秒下降；SwiftWAM 以不看語言的 IDM 在單張 4090 上 15–30 Hz 執行。
