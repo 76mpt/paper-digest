@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-26](digests/2026/2026-12-26.md)：WAM Beats VLA 用相同動作專家與資料受控比較，影片主幹的 WAM 在 114 個任務贏 62 個、優勢全來自影片監督；JASPER 端到端訓練後讓 policy 讀想像的未來最多 +15 點；Strongly Language-Centric WM 🚩 主張用密集文字狀態減少 rollout 漂移，是無語言路線的反方；Semi-Supervised IDM 標註人體影片勝過 latent action，Hi-H2H 發現機器人關節空間監督勝過人體 pose。
 - [2026-12-25](digests/2026/2026-12-25.md)：DreamTamer 發現 action-conditioned 世界模型只換 seed 就改變互動結果，只用影像相似度 reward 後訓練會學到壓掉手臂動作來騙分；ReCycle（ICLR 2027）用 cycle-consistency 讓無動作影片監督 latent action；Ego2Dex 🚩 把人手 pose 與機器人關節學成共享 latent 接上 WAM；RhythmFlow（WACV 2027）用「心率對重取樣等變」做 label-free TTA，可搬到 RAC。
 - [2026-12-24](digests/2026/2026-12-24.md)：Same Rankings 證明 visual reward 的離線排序分數高不代表 RL 有用（依分數挑 reward 不比隨機好），計數器 reward 必須拿 RL 結果證明；Tora-live 🚩（ICLR 2027）定義 contact-phase drift，接觸時機比感知品質退化得快；RAP 發現世界模型多搜幾輪、預測成本越低，執行反而越差；ReCASE、PIVOT 用一段參考示範校準品質與進度。
 - [2026-12-23](digests/2026/2026-12-23.md)：RoboVIF 🚩 把「換一段示範，policy 會不會跟著換」做成 benchmark（22 個任務家族、每個場景配多段示範）；Closer is not always better 發現 SSv2 上常數和 V-JEPA 2 的 latent 誤差幾乎一樣（0.77 vs 0.76），挑對未來卻是 9.9% 對 87.1%；SSB-WM 🚩 只靠世界模型和不用 LLM 的 parser 模仿第三人稱影片；EvUBody（ICLR 2027）是 event 輔助上半身加手部重建的資料集。
