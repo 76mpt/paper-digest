@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-29](digests/2026/2026-12-29.md)：目標日 Mon, 28 Dec 2026 arXiv 沒有公布（年末假期），今天沒有新論文。
 - [2026-12-26](digests/2026/2026-12-26.md)：WAM Beats VLA 用相同動作專家與資料受控比較，影片主幹的 WAM 在 114 個任務贏 62 個、優勢全來自影片監督；JASPER 端到端訓練後讓 policy 讀想像的未來最多 +15 點；Strongly Language-Centric WM 🚩 主張用密集文字狀態減少 rollout 漂移，是無語言路線的反方；Semi-Supervised IDM 標註人體影片勝過 latent action，Hi-H2H 發現機器人關節空間監督勝過人體 pose。
 - [2026-12-25](digests/2026/2026-12-25.md)：DreamTamer 發現 action-conditioned 世界模型只換 seed 就改變互動結果，只用影像相似度 reward 後訓練會學到壓掉手臂動作來騙分；ReCycle（ICLR 2027）用 cycle-consistency 讓無動作影片監督 latent action；Ego2Dex 🚩 把人手 pose 與機器人關節學成共享 latent 接上 WAM；RhythmFlow（WACV 2027）用「心率對重取樣等變」做 label-free TTA，可搬到 RAC。
 - [2026-12-24](digests/2026/2026-12-24.md)：Same Rankings 證明 visual reward 的離線排序分數高不代表 RL 有用（依分數挑 reward 不比隨機好），計數器 reward 必須拿 RL 結果證明；Tora-live 🚩（ICLR 2027）定義 contact-phase drift，接觸時機比感知品質退化得快；RAP 發現世界模型多搜幾輪、預測成本越低，執行反而越差；ReCASE、PIVOT 用一段參考示範校準品質與進度。
@@ -30,8 +31,3 @@
 - [2026-12-03](digests/2026/2026-12-03.md)：WAM 用大量無動作影片加少量動作示範即追平全標籤；CueBridge-WAM 以人體示範影片指定任務、勝過語言條件 🚩；KATok 把動作 token 拆成內容與節奏；DreamPulse 用 event 監督 WAM 的幀間動力學、延遲降 64%。
 - [2026-12-02](digests/2026/2026-12-02.md)：DiffRAC 用凍結 video diffusion 的時間 attention 數重複動作 🚩；Persistence Floors 量 4 個 latent 世界模型「複製上一幀」的分數並提出 lift；The Latent Clock 指出 latent 時間壓縮讓快速事件失敗；Measuring the Planner 把 55% 的 planning 失敗歸給 CEM。
 - [2026-12-01](digests/2026/2026-12-01.md)：WAM vs VLA 受控比較：把延遲算進去後 WAM 優勢消失、兩者在 chunk 交界都跳 19 mm；GroundedDream 對齊多段 rollout 動態後做世界模型內 RL；SeGo-WAM 證明 action 只需語意和幾何；LongWM-Bench 評 12 個互動世界模型的 60–180 秒 rollout 🚩。
-- [2026-11-28](digests/2026/2026-11-28.md)：目標日 Fri, 27 Nov 2026 arXiv 沒有公布（感恩節假期），今天沒有新論文。
-- [2026-11-27](digests/2026/2026-11-27.md)：NWM 稽核發現訓練和 rollout 的動作編碼不一致，只修輸入誤差就降 42%；WorldReforge 顯示 5 個機器人世界模型幾乎贏不了「複製第一幀」；CoDiCount 用 codec 運動向量幫 VLM 數重複次數 🚩；CoWM 單一人體示範轉機器人 🚩。
-- [2026-11-26](digests/2026/2026-11-26.md)：Agent-State LAM 先學代理人物理狀態再推 latent action（P2 的同動機對手，有 code）；Any2Act 用單一示範（含人體影片）指定沒看過的任務並追蹤示範進度 🚩；SimPWM 凍結模擬物體測影片世界模型是否真的跟著條件走。
-- [2026-11-25](digests/2026/2026-11-25.md)：DexLatentWorld 在點雲上從人手示範學跨 embodiment 的 3D latent action 🚩；Entangle 用一段人體影片當 context 指定任務的 WAM 🚩；DriveOddsBench 預先登記檢驗 11 個駕駛世界模型，全部低估不確定性。
-- [2026-11-24](digests/2026/2026-11-24.md)：EgoLAM 用實測手腕運動監督 latent action、相機運動另給 forward model 🚩；FlowScope 受控比較顯示公制 3D scene flow 預訓練勝過 2D tracks 與 scale-free 3D；Round-Trip Check 發現 CEM 越優化越會丟掉已解出的問題。
