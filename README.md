@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2026-12-30](digests/2026/2026-12-30.md)：無影片預訓練也能學 latent action（motion／state 分支讓 DINOv2 補回 90.2% 差距）🚩；π0.5 推論壓到 9.64 ms、60 Hz 重新規劃，動搖「語言拖慢推論」的論點；Teaching WAMs to Put the Future into Words 連續第二天主張語言當未來狀態；PRISM 鎖 Fourier 相位保步態、Ananke-WM 🚩 用圓座標 latent 處理週期 rollout。
 - [2026-12-29](digests/2026/2026-12-29.md)：目標日 Mon, 28 Dec 2026 arXiv 沒有公布（年末假期），今天沒有新論文。
 - [2026-12-26](digests/2026/2026-12-26.md)：WAM Beats VLA 用相同動作專家與資料受控比較，影片主幹的 WAM 在 114 個任務贏 62 個、優勢全來自影片監督；JASPER 端到端訓練後讓 policy 讀想像的未來最多 +15 點；Strongly Language-Centric WM 🚩 主張用密集文字狀態減少 rollout 漂移，是無語言路線的反方；Semi-Supervised IDM 標註人體影片勝過 latent action，Hi-H2H 發現機器人關節空間監督勝過人體 pose。
 - [2026-12-25](digests/2026/2026-12-25.md)：DreamTamer 發現 action-conditioned 世界模型只換 seed 就改變互動結果，只用影像相似度 reward 後訓練會學到壓掉手臂動作來騙分；ReCycle（ICLR 2027）用 cycle-consistency 讓無動作影片監督 latent action；Ego2Dex 🚩 把人手 pose 與機器人關節學成共享 latent 接上 WAM；RhythmFlow（WACV 2027）用「心率對重取樣等變」做 label-free TTA，可搬到 RAC。
