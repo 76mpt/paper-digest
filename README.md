@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2027-01-01](digests/2027/2027-01-01.md)：Hazard twins 顯示四個影片世界模型判斷動作造成的結果不比隨機好、結果反轉時 FVD 幾乎不變；WoVR 判為成功的動作序列重播有 27% 失敗；ICLDuo 🚩 用人體示範影片指定任務勝過文字；ThinkTime-Bench 量到即時條件下慢推理層多數時候拖累成績。
 - [2026-12-31](digests/2026/2026-12-31.md)：JEPA's Last Exam 🚩 用成對反向題拆開世界模型「證據缺失／沒用上／校準錯」，cadence 題上影像差異 baseline 勝過所有 predictor；AAAI 2027 論文用遮罩證明 WAM 在 OOD 時真的依賴預測的未來；InstantWAM（ICLR 2027）免訓練一步解碼；Selection Regret、Idle-Frame Removal、錯誤焦距造成假運動同日指出評估與前處理藏錯。
 - [2026-12-30](digests/2026/2026-12-30.md)：無影片預訓練也能學 latent action（motion／state 分支讓 DINOv2 補回 90.2% 差距）🚩；π0.5 推論壓到 9.64 ms、60 Hz 重新規劃，動搖「語言拖慢推論」的論點；Teaching WAMs to Put the Future into Words 連續第二天主張語言當未來狀態；PRISM 鎖 Fourier 相位保步態、Ananke-WM 🚩 用圓座標 latent 處理週期 rollout。
 - [2026-12-29](digests/2026/2026-12-29.md)：目標日 Mon, 28 Dec 2026 arXiv 沒有公布（年末假期），今天沒有新論文。
