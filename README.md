@@ -10,6 +10,7 @@
 
 ## 最近的日報
 <!-- DIGEST-INDEX -->
+- [2027-01-02](digests/2027/2027-01-02.md)：LaFree WM 用離散 inverse 碼取代動作標籤，只標 1% 就勝過全標註的 LeWM；Reversed Action Effects 發現駕駛世界模型會把煞車效果學成反號、預測誤差看不出來；OpenLAM（1B–14B）與 ASTER 🚩（3D 點運動當統一動作）擴大 latent action 規模；Where Do WAMs Read Language 顯示指令經影片 token 才傳到動作。
 - [2027-01-01](digests/2027/2027-01-01.md)：Hazard twins 顯示四個影片世界模型判斷動作造成的結果不比隨機好、結果反轉時 FVD 幾乎不變；WoVR 判為成功的動作序列重播有 27% 失敗；ICLDuo 🚩 用人體示範影片指定任務勝過文字；ThinkTime-Bench 量到即時條件下慢推理層多數時候拖累成績。
 - [2026-12-31](digests/2026/2026-12-31.md)：JEPA's Last Exam 🚩 用成對反向題拆開世界模型「證據缺失／沒用上／校準錯」，cadence 題上影像差異 baseline 勝過所有 predictor；AAAI 2027 論文用遮罩證明 WAM 在 OOD 時真的依賴預測的未來；InstantWAM（ICLR 2027）免訓練一步解碼；Selection Regret、Idle-Frame Removal、錯誤焦距造成假運動同日指出評估與前處理藏錯。
 - [2026-12-30](digests/2026/2026-12-30.md)：無影片預訓練也能學 latent action（motion／state 分支讓 DINOv2 補回 90.2% 差距）🚩；π0.5 推論壓到 9.64 ms、60 Hz 重新規劃，動搖「語言拖慢推論」的論點；Teaching WAMs to Put the Future into Words 連續第二天主張語言當未來狀態；PRISM 鎖 Fourier 相位保步態、Ananke-WM 🚩 用圓座標 latent 處理週期 rollout。
@@ -32,5 +33,3 @@
 - [2026-12-05](digests/2026/2026-12-05.md)：latent action 在環境內可解碼、跨環境轉移很差（NeurIPS ws）；CREST 用累計事件數監督 VLA 的完成判斷；WBench-Long 評 17 個世界模型到一小時 🚩；兩篇 RAC（dm-dt 週期回歸、Rule2Referee）🚩；Hori 學長的 EvEgoIMU（event + IMU pose）。
 - [2026-12-04](digests/2026/2026-12-04.md)：開源 27B WAM Praxis-1 顯示誤差主要來自想像的未來而非動作 readout；WACA 指出外觀分不出的未來成功率差 21 點；episode 長度就能預測失敗（AUROC 0.997）；EventWorld 只用 event 預測未來幾何。
 - [2026-12-03](digests/2026/2026-12-03.md)：WAM 用大量無動作影片加少量動作示範即追平全標籤；CueBridge-WAM 以人體示範影片指定任務、勝過語言條件 🚩；KATok 把動作 token 拆成內容與節奏；DreamPulse 用 event 監督 WAM 的幀間動力學、延遲降 64%。
-- [2026-12-02](digests/2026/2026-12-02.md)：DiffRAC 用凍結 video diffusion 的時間 attention 數重複動作 🚩；Persistence Floors 量 4 個 latent 世界模型「複製上一幀」的分數並提出 lift；The Latent Clock 指出 latent 時間壓縮讓快速事件失敗；Measuring the Planner 把 55% 的 planning 失敗歸給 CEM。
-- [2026-12-01](digests/2026/2026-12-01.md)：WAM vs VLA 受控比較：把延遲算進去後 WAM 優勢消失、兩者在 chunk 交界都跳 19 mm；GroundedDream 對齊多段 rollout 動態後做世界模型內 RL；SeGo-WAM 證明 action 只需語意和幾何；LongWM-Bench 評 12 個互動世界模型的 60–180 秒 rollout 🚩。
